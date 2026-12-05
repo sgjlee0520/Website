@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>survey-gate - Songgun Lee</title>
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <aside class="sidebar">
+        <div class="sidebar-header">
+            <div class="profile-image-container">
+                <img src="../SonggunLee_.jpg" alt="Songgun Lee" class="profile-image">
+            </div>
+            <h1 class="brand-name"><a href="../index.html">Songgun Lee</a></h1>
+            <p class="brand-tagline">Undergraduate Researcher<br>Mazur Lab, UC Santa Barbara</p>
+        </div>
+
+        <nav class="sidebar-nav">
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="../index.html" class="nav-link"><span class="nav-en">Home</span><span class="nav-kr">홈</span></a></li>
+                <li class="nav-item"><a href="../research.html" class="nav-link"><span class="nav-en">Research</span><span class="nav-kr">연구</span></a></li>
+                <li class="nav-item"><a href="../teaching.html" class="nav-link"><span class="nav-en">Teaching</span><span class="nav-kr">교육</span></a></li>
+                <li class="nav-item"><a href="../projects.html" class="nav-link active"><span class="nav-en">Projects</span><span class="nav-kr">프로젝트</span></a></li>
+                <li class="nav-item"><a href="../resume.html" class="nav-link"><span class="nav-en">CV</span><span class="nav-kr">CV</span></a></li>
+                <li class="nav-item"><a href="../about.html" class="nav-link"><span class="nav-en">About</span><span class="nav-kr">소개</span></a></li>
+                <li class="nav-item"><a href="../contact.html" class="nav-link"><span class="nav-en">Contact</span><span class="nav-kr">연락처</span></a></li>
+            </ul>
+        <!-- Language Toggle -->
+        <div class="lang-switcher">
+            <button class="lang-btn active" data-lang="en" onclick="setLang('en')">EN</button>
+            <button class="lang-btn" data-lang="kr" onclick="setLang('kr')">한국어</button>
+        </div>
+        </nav>
+
+        <div class="sidebar-footer">
+            <div class="social-links">
+                <a href="https://www.linkedin.com/in/songgun-lee-562991227/" target="_blank" rel="noopener noreferrer"
+                    aria-label="LinkedIn">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                        <rect x="2" y="9" width="4" height="12"></rect>
+                        <circle cx="4" cy="4" r="2"></circle>
+                    </svg>
+                </a>
+                <a href="https://github.com/sgjlee0520" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path
+                            d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 1.19 6.44 1.54A3.37 3.37 0 0 0 9 15.82V19">
+                        </path>
+                    </svg>
+                </a>
+</div>
+            <p class="copyright">&copy; 2026 Songgun Lee.</p>
+        </div>
+    </aside>
+
+    <!-- Mobile Toggle -->
+    <div class="hamburger">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+    </div>
+
+    <main class="main-content project-detail">
+        <section class="project-detail-hero">
+            <div class="container">
+                <h1 class="page-title">survey-gate</h1>
+                <p class="page-subtitle">
+                    <span data-lang="en">Practice exams unlocked by a short survey, which collected the responses for my PHYS 180 study.</span>
+                    <span data-lang="kr">짧은 설문을 마치면 연습 시험을 받을 수 있는 페이지로, PHYS 180 연구의 설문 응답을 모았습니다.</span>
+                </p>
+                <div class="detail-meta">
+                    <span class="tech-tag">HTML</span>
+                    <span class="tech-tag">JavaScript</span>
+                    <span class="tech-tag">GitHub Pages</span>
+                    <span class="tech-tag">GitHub Actions</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="detail-content">
+            <div class="container">
+                <div class="content-block">
+                    <h2><span data-lang="en">Why I built it</span><span data-lang="kr">만든 이유</span></h2>
+                    <p>In Spring 2026 I was a Learning Assistant for PHYS 23, and in PHYS 180 I ran a study of how studying with AI affects the way students organize physics knowledge (see <a href="../teaching.html#phys180">Teaching</a>). The study needed survey responses from the class at three points in the quarter. I was also writing practice midterms and finals for the class, so I put the practice exams and their solutions behind short anonymous surveys. The surveys collected 103, 63 and 102 responses from a class of about 105 students.</p>
+                </div>
+                <div class="content-block">
+                    <h2><span data-lang="en">How it works</span><span data-lang="kr">작동 방식</span></h2>
+                    <p>Each gate is a static page on GitHub Pages that embeds a Google Form, with the download hidden until the form is submitted. The first version, for the midterm, opened the survey and the download at set times during class and treated the form's second page load as a submission.</p>
+                    <p>For the final I made the signal explicit. The form redirects, after submission, to a small page on the same site. When the embedded frame reaches that page, the main page can read the frame's address, because both are now on the same site, and the small page also sends a message to its parent. Either one reveals the download.</p>
+                    <p>The core of <code>gate.js</code>, slightly condensed:</p>
+                    <div class="code-snippet"><pre><code>  var iframe = document.getElementById("survey-frame");
+  var downloadSection = document.getElementById("download-section");
+  var downloadShown = false;
+
+  iframe.src = "https://docs.google.com/forms/d/e/" + config.formId + "/viewform?embedded=true";
+
+  function showDownload() {
+    if (downloadShown) return;
+    downloadShown = true;
+    downloadSection.classList.remove("hidden");
+    downloadSection.classList.add("visible");
+  }
+
+  // The form redirects to submitted.html on this site. While the frame is still
+  // on Google Forms, reading its address throws (cross-origin).
+  function checkSubmittedIframe() {
+    try {
+      if (iframe.contentWindow.location.href.indexOf("submitted.html") !== -1) showDownload();
+    } catch (e) {}
+  }
+
+  // submitted.html also tells its parent directly.
+  window.addEventListener("message", function (event) {
+    if (event.data &amp;&amp; event.data.type === "survey-submitted") showDownload();
+  });
+
+  iframe.addEventListener("load", checkSubmittedIframe);</code></pre></div>
+                    <p>The solution keys had to wait until a set time. The PDF was kept on a separate branch, and a scheduled GitHub Actions workflow copied it onto the published site at the release time. Until then the file was not on the site at all, so the checks in the page were only a convenience and the schedule did the enforcing.</p>
+                    <p>Source code on <a href="https://github.com/sgjlee0520/survey-gate" target="_blank" rel="noopener noreferrer">GitHub</a>.</p>
+                </div>
+
+                <div class="project-nav-footer">
+                    <a href="../projects.html" class="btn btn-primary"><span data-lang="en">Back to Projects</span><span data-lang="kr">프로젝트로</span></a>
+                </div>
+            </div>
+        </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2026 Songgun Lee. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="https://www.linkedin.com/in/songgun-lee-562991227/" target="_blank"
+                        rel="noopener noreferrer">LinkedIn</a>
+                    <a href="https://github.com/sgjlee0520" target="_blank" rel="noopener noreferrer">GitHub</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    </main>
+    <script>
+    (function() {
+        var saved = localStorage.getItem('siteLang') || 'en';
+        if (saved === 'kr') document.body.classList.add('lang-kr');
+        document.querySelectorAll('.lang-btn').forEach(function(btn) {
+            btn.classList.toggle('active', btn.dataset.lang === saved);
+        });
+    })();
+    function setLang(lang) {
+        localStorage.setItem('siteLang', lang);
+        document.body.classList.toggle('lang-kr', lang === 'kr');
+        document.querySelectorAll('.lang-btn').forEach(function(btn) {
+            btn.classList.toggle('active', btn.dataset.lang === lang);
+        });
+    }
+    </script>
+    <script src="../script.js"></script>
+</body>
+
+</html>

@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Scrooge - Songgun Lee</title>
+    <title>scrooge - Songgun Lee</title>
     <link rel="stylesheet" href="../styles.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -78,16 +78,10 @@
                     <span data-lang="kr">로컬 OCR과 플롯 디지털화로 AI 에이전트에게 이미지 대신 텍스트와 숫자를 넘겨줍니다.</span>
                 </p>
                 <div class="detail-meta">
-                    <span class="tech-tag">OCR</span>
-                    <span class="tech-tag">Plot Digitization</span>
-                    <span class="tech-tag">MCP Server</span>
                     <span class="tech-tag">Python</span>
-                </div>
-                <div style="margin-top: 2rem;">
-                    <a href="https://sgjlee0520-scrooge.hf.space/" target="_blank" rel="noopener noreferrer"
-                        class="btn btn-primary"><span data-lang="en">Try Live Demo</span><span data-lang="kr">라이브 데모</span></a>
-                    <a href="https://github.com/sgjlee0520/scrooge" target="_blank" rel="noopener noreferrer"
-                        class="btn btn-primary" style="margin-left: 0.75rem;"><span data-lang="en">View on GitHub</span><span data-lang="kr">GitHub</span></a>
+                    <span class="tech-tag">OCR</span>
+                    <span class="tech-tag">Plot digitization</span>
+                    <span class="tech-tag">MCP server</span>
                 </div>
             </div>
         </section>
@@ -95,30 +89,29 @@
         <section class="detail-content">
             <div class="container">
                 <div class="content-block">
-                    <h2><span data-lang="en">Project Overview</span><span data-lang="kr">프로젝트 개요</span></h2>
-                    <p>
-                        <span data-lang="en"><strong>scrooge</strong> runs OCR and plot-to-data conversion on your own machine, so an AI agent works from compact text and numbers instead of raw images. PDFs become text through Tesseract OCR, and plots become digitized curve data. This uses up to about 35 times fewer tokens than sending the images to a vision model.</span>
-                        <span data-lang="kr"><strong>scrooge</strong>는 OCR과 플롯 데이터 변환을 내 컴퓨터에서 실행해, AI 에이전트가 원본 이미지 대신 짧은 텍스트와 숫자로 작업하게 합니다. PDF는 Tesseract OCR로 텍스트가 되고, 그래프는 디지털화된 곡선 데이터가 됩니다. 이미지를 비전 모델에 그대로 넣을 때보다 토큰을 최대 약 35배 적게 씁니다.</span>
-                    </p>
-                    <p>
-                        <span data-lang="en">I built it as a utility for lab work. It digitizes plots from papers and lab notebooks, extracts tables from scanned handouts, and serves both through an MCP server so that coding agents can call them as tools. A demo runs on Hugging Face Spaces, and the full pipeline runs locally.</span>
-                        <span data-lang="kr">실험실 작업에 쓰려고 만든 도구입니다. 논문과 실험 노트의 그래프를 디지털화하고, 스캔한 자료에서 표를 추출하며, MCP 서버를 통해 코딩 에이전트가 이 기능을 도구로 호출할 수 있습니다. 데모는 Hugging Face Spaces에서 실행되고, 전체 파이프라인은 로컬에서 실행됩니다.</span>
-                    </p>
+                    <h2><span data-lang="en">Overview</span><span data-lang="kr">개요</span></h2>
+                    <p>scrooge is two tools behind one web page and one MCP server. <strong>Plot to data</strong> turns a picture of a plot into a table of (x, y) values. <strong>PDF to text</strong> turns PDFs and images into plain text or Markdown. The idea is to give an AI model the data instead of a picture of the data. A model shown a plot can only estimate the values, while a model given the numbers can compute with them, and the numbers cost far fewer tokens.</p>
+                    <p>It is written in Python and served with Flask. The digitizer uses NumPy, SciPy and Pillow, and the text extraction uses PyMuPDF and Tesseract.</p>
                 </div>
-
                 <div class="content-block">
-                    <h2><span data-lang="en">Links</span><span data-lang="kr">링크</span></h2>
-                    <div
-                        style="margin-top: 1rem; padding: 2rem; background: var(--bg-card); border-radius: 8px; border: 1px solid var(--border-color); text-align: center;">
-                        <p style="margin-bottom: 1.5rem; color: var(--text-secondary);">
-                            <span data-lang="en">Source code and interactive demo.</span>
-                            <span data-lang="kr">소스 코드와 인터랙티브 데모.</span>
-                        </p>
-                        <a href="https://github.com/sgjlee0520/scrooge" target="_blank" rel="noopener noreferrer"
-                            class="btn btn-primary"><span data-lang="en">GitHub Repository</span><span data-lang="kr">GitHub 저장소</span></a>
-                        <a href="https://sgjlee0520-scrooge.hf.space/" target="_blank" rel="noopener noreferrer"
-                            class="btn btn-primary" style="margin-left: 0.75rem;"><span data-lang="en">Hugging Face Demo</span><span data-lang="kr">Hugging Face 데모</span></a>
-                    </div>
+                    <h2><span data-lang="en">Plot to data</span><span data-lang="kr">그래프에서 데이터로</span></h2>
+                    <p>You click two points of known value on each axis, which fixes the mapping from pixels to data (logarithmic axes work too). Then you click each curve to sample its color, and every pixel close enough to that color is kept. For a line, the program takes the median row in each pixel column and thins the result to 60 points. For scattered points, it finds each connected blob of pixels and takes its centroid.</p>
+                    <h3>A check on my own plot</h3>
+                    <p>I ran the digitizer on the plot from my <a href="jumping-ring.html">jumping-ring report</a>. I calibrated the axes at 50 and 140 °C and at 40 and 60 cm, and sampled the color of the fitted line. It returned 60 points, shown as red circles below. A straight-line fit to those points gives a slope of −0.230 cm/°C and an intercept of 71.7 cm. The line drawn in the plot has a slope of −0.232 and an intercept of 71.83, and every recovered point lies within 0.3 cm of it.</p>
+                    <figure class="site-figure wide"><img src="../images/scrooge-digitized.png" alt="Jump height against ring temperature, with the points recovered by scrooge marked in red along the fitted line"><figcaption>The jumping-ring plot with the 60 points scrooge recovered from the fitted line (red circles).</figcaption></figure>
+                </div>
+                <div class="content-block">
+                    <h2><span data-lang="en">PDF to text</span><span data-lang="kr">PDF에서 텍스트로</span></h2>
+                    <p>Each page of a PDF goes to the method that suits it. A page with a text layer is read directly with PyMuPDF, which is fast and exact, and converted to Markdown that keeps headings, lists and tables. A scanned page is rendered at 300 dpi and read with Tesseract OCR. Because the choice is made page by page, a PDF that mixes scanned and digital pages comes out right. Images go straight to Tesseract.</p>
+                </div>
+                <div class="content-block">
+                    <h2><span data-lang="en">Token cost</span><span data-lang="kr">토큰 비용</span></h2>
+                    <p>Anthropic bills an image at about its width times its height, divided by 750, in tokens. A screenshot of a plot 1092 pixels square costs about 1,590 tokens, and five points extracted from it cost about 45, which is about 35 times fewer. That is the best case. The saving shrinks as the image gets smaller or the table gets longer. The 840 by 600 pixel plot above costs about 670 tokens as an image and about 320 as 60 points. The saving also repeats, because an image in a conversation is read again on every later turn.</p>
+                </div>
+                <div class="content-block">
+                    <h2><span data-lang="en">For AI agents</span><span data-lang="kr">AI 에이전트용</span></h2>
+                    <p>An MCP server exposes four tools, <code>pdf_to_text</code>, <code>image_to_text</code>, <code>digitize_plot</code> and <code>list_ocr_languages</code>, so that Claude Code, Codex and other MCP clients can read scanned papers and figures as text. Everything runs on your own machine. A copy also runs on Hugging Face Spaces for people who do not want to install it.</p>
+                    <p>Source code on <a href="https://github.com/sgjlee0520/scrooge" target="_blank" rel="noopener noreferrer">GitHub</a>. Online version on <a href="https://sgjlee0520-scrooge.hf.space/" target="_blank" rel="noopener noreferrer">Hugging Face Spaces</a>.</p>
                 </div>
 
                 <div class="project-nav-footer">
