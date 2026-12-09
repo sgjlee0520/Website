@@ -76,3 +76,20 @@ function setLang(lang) {
 
 
 
+
+// Sidebar: on a page whose sections have their own tabs (the home page), highlight the tab for the section in view
+(function () {
+    const page = p => p.replace(/index\.html$/, '');
+    const tabs = [...document.querySelectorAll('.sidebar .nav-link')].filter(a => page(a.pathname) === page(location.pathname));
+    if (tabs.length < 2) return;
+    const update = () => {
+        let current = tabs[0];
+        for (const a of tabs) {
+            const el = a.hash && document.getElementById(a.hash.slice(1));
+            if (el && el.getBoundingClientRect().top < 150) current = a;
+        }
+        tabs.forEach(a => a.classList.toggle('active', a === current));
+    };
+    addEventListener('scroll', update, { passive: true });
+    update();
+})();

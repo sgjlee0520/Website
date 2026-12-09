@@ -7,6 +7,7 @@
     <meta name="description" content="Songgun Lee is a physics senior at UC Santa Barbara and an undergraduate researcher in the Mazur Lab, applying to PhD programs for Fall 2027.">
     <title>Songgun Lee - Physics, UC Santa Barbara</title>
     <link rel="stylesheet" href="styles.css">
+    <script type="module" src="https://cdn.jsdelivr.net/npm/@google/model-viewer@3.5.0/dist/model-viewer.min.js"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -26,8 +27,11 @@
         <nav class="sidebar-nav">
             <ul class="nav-menu">
                 <li class="nav-item"><a href="index.html" class="nav-link active"><span class="nav-en">Home</span><span class="nav-kr">홈</span></a></li>
-                <li class="nav-item"><a href="research.html" class="nav-link"><span class="nav-en">Research</span><span class="nav-kr">연구</span></a></li>
-                <li class="nav-item"><a href="teaching.html" class="nav-link"><span class="nav-en">Teaching</span><span class="nav-kr">교육</span></a></li>
+                <li class="nav-item"><a href="index.html#research" class="nav-link"><span class="nav-en">Research</span><span class="nav-kr">연구</span></a></li>
+                <li class="nav-item nav-sub"><a href="index.html#hardware" class="nav-link"><span class="nav-en">Hardware</span><span class="nav-kr">장비</span></a></li>
+                <li class="nav-item nav-sub"><a href="index.html#measurements" class="nav-link"><span class="nav-en">Measurements</span><span class="nav-kr">측정</span></a></li>
+                <li class="nav-item"><a href="index.html#teaching" class="nav-link"><span class="nav-en">Teaching</span><span class="nav-kr">교육</span></a></li>
+                <li class="nav-item nav-sub"><a href="index.html#videos-slides" class="nav-link"><span class="nav-en">Videos and Slides</span><span class="nav-kr">영상과 슬라이드</span></a></li>
                 <li class="nav-item"><a href="projects.html" class="nav-link"><span class="nav-en">Projects</span><span class="nav-kr">프로젝트</span></a></li>
                 <li class="nav-item"><a href="resume.html" class="nav-link"><span class="nav-en">CV</span><span class="nav-kr">CV</span></a></li>
                 <li class="nav-item"><a href="about.html" class="nav-link"><span class="nav-en">About</span><span class="nav-kr">소개</span></a></li>
@@ -81,87 +85,431 @@
                     <p class="hero-tagline"><span data-lang="en">Physics B.S. 2027, UC Santa Barbara<br>Undergraduate Researcher, Mazur Lab</span><span data-lang="kr">UC 산타바바라 물리학 학사 (2027년 졸업 예정)<br>Mazur Lab 학부 연구원</span></p>
                     <p class="hero-summary"><span data-lang="en">I am a senior in physics at UC Santa Barbara and an undergraduate researcher in Prof. Greg Mazur’s lab in the Materials Department. I process samples in the cleanroom, help measure them in a dilution refrigerator, and design the cryogenic hardware that holds them. I am applying to PhD programs for Fall 2027 to work on experimental condensed matter physics and quantum devices.</span><span data-lang="kr">UC 산타바바라 물리학과 4학년이며, 재료공학과 Greg Mazur 교수 연구실의 학부 연구원입니다. 클린룸에서 시료를 공정하고, 희석 냉동기 측정을 돕고, 시료를 고정하는 극저온 하드웨어를 설계합니다. 2027년 가을 학기 박사과정에 지원하고 있으며, 응집물질 실험물리와 양자 소자를 연구하고자 합니다.</span></p>
                     <div class="hero-buttons">
-                        <a href="research.html" class="btn btn-primary"><span data-lang="en">Research</span><span data-lang="kr">연구</span></a>
+                        <a href="#research" class="btn btn-primary"><span data-lang="en">Research</span><span data-lang="kr">연구</span></a>
                         <a href="resume.html" class="btn btn-secondary">CV</a>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Research -->
-        <section class="explorations-section">
+        <section class="page-hero sub-hero" id="research">
             <div class="container">
-                <div class="explorations-header">
-                    <h2 class="section-title"><span data-lang="en">Research</span><span data-lang="kr">연구</span></h2>
-                    <p class="explorations-subtitle"><span data-lang="en">Mazur Lab, UCSB Materials Department, since May 2026. Current project: testing whether amorphous vanadium silicide thin films superconduct.</span><span data-lang="kr">2026년 5월부터 UCSB 재료공학과 Mazur Lab에서 연구하고 있습니다. 현재 과제: 비정질 바나듐 실리사이드 박막이 초전도성을 보이는지 확인하는 것.</span></p>
-                </div>
-                <div class="explorations-grid">
-                    <article class="exploration-card">
-                        <span class="exploration-pill">Fabrication</span>
-                        <h3 class="exploration-title">Cleanroom processing</h3>
-                        <p class="exploration-description">Photolithography, wet etching (HF, HCl, BOE) and wire bonding at the UCSB Nanofab.</p>
-                        <a href="research.html#fabrication" class="project-link">Read more</a>
-                    </article>
-                    <article class="exploration-card">
-                        <span class="exploration-pill">Measurement</span>
-                        <h3 class="exploration-title">Dilution refrigerator</h3>
-                        <p class="exploration-description">Cooldowns, wiring, and lock-in magnetotransport on Ge/SiGe Hall bars.</p>
-                        <a href="research.html#measurement" class="project-link">Read more</a>
-                    </article>
-                    <article class="exploration-card">
-                        <span class="exploration-pill">Hardware</span>
-                        <h3 class="exploration-title">Cryogenic sample hardware</h3>
-                        <p class="exploration-description">Copper cold fingers and a bottom-loader trolley, designed in Autodesk Fusion and machined in the shop.</p>
-                        <a href="research.html#hardware" class="project-link">Read more</a>
-                    </article>
-                </div>
+                <h2 class="page-title"><span data-lang="en">Research</span><span data-lang="kr">연구</span></h2>
+                <p class="page-subtitle">Undergraduate Researcher, Mazur Lab (Prof. Greg Mazur)<br>Materials Department, UC Santa Barbara, May 2026 to present</p>
             </div>
         </section>
 
-        <!-- Teaching -->
         <section class="professional-narrative">
             <div class="container">
                 <div class="narrative-content">
-                    <h2 class="section-title"><span data-lang="en">Teaching</span><span data-lang="kr">교육</span></h2>
                     <div class="narrative-text">
-                        <p><span data-lang="en">In Spring 2026 I was an Undergraduate Learning Assistant for PHYS 23, Introduction to Electromagnetism: three sections a week for 105 students, weekly office hours, and a three-hour review session before each exam. The same quarter, in PHYS 180 (Teaching Physics), I ran a survey study of how studying with AI affects the way students organize physics knowledge. I also mentor through the Society of Physics Students and run demonstrations at elementary school science nights with Physics Circus.</span><span data-lang="kr">2026년 봄 학기에 PHYS 23(전자기학 입문)의 학부 러닝 어시스턴트로 일했습니다. 매주 세 개 분반(총 105명)을 맡았고, 매주 오피스 아워를 열었으며, 시험 전마다 3시간 복습 세션을 진행했습니다. 같은 학기 PHYS 180(물리 교육) 수업에서는 AI를 활용한 공부가 학생들의 물리 지식 구조에 어떤 영향을 주는지 설문으로 조사했습니다. Society of Physics Students에서 멘토로 활동하고, Physics Circus와 함께 초등학교 과학의 밤 행사에서 시연도 하고 있습니다.</span></p>
-                    </div>
-                    <div class="text-center">
-                        <a href="teaching.html" class="btn btn-secondary"><span data-lang="en">Teaching and mentoring</span><span data-lang="kr">교육과 멘토링</span></a>
+                        <h3 id="lab">The lab</h3>
+                        <p>Prof. Mazur’s group is a new condensed-matter lab at UCSB that works on superconductor and semiconductor quantum devices in germanium (Ge/SiGe) heterostructures. I joined in May 2026. Most of my work so far has been the practical side of getting a sample from a wafer to a measurement at low temperature: cleanroom processing, wiring and cooling the dilution refrigerator, and designing the hardware in between.</p>
+
+                        <h3 id="project">Current project</h3>
+                        <p>My own project is a thin-film study: testing whether amorphous vanadium silicide superconducts. It is just starting, and the first step is fabricating the films and devices.</p>
+
+                        <h3 id="fabrication">Fabrication</h3>
+                        <p>I process samples at the UCSB Nanofab and wire bond them for low-temperature measurement. I am learning the photolithography process and being trained on each step: cleaning, cleaving, deposition, resist coating, exposure, development, wet etching (HF, HCl and BOE) and resist strip. I am authorized on the field-emission SEM, atomic layer deposition, e-beam evaporation, the maskless aligner and rapid thermal processing.</p>
+
+                        <h3 id="measurement">Low-temperature measurement</h3>
+                        <p>I assist with lock-in magnetotransport measurements of Ge/SiGe Hall bars in the dilution refrigerator, and I wire bond samples and run resistance measurements on a PPMS. <a href="#measurements">See Measurements below.</a></p>
+
+                        <h3 id="ground-loop">A ground loop</h3>
+                        <p>The lab’s dilution refrigerators had a heating problem. I traced it to a ground loop between the fridge and the instrument chassis and solved it.</p>
+
+                        <h3 id="cryo-hardware">Cryogenic hardware</h3>
+                        <p>I design sample hardware in Autodesk Fusion and make it in the machine shop (manual mill, lathe, drill, bandsaw and chop saw) or on a 3D printer.</p>
+                        <ul>
+                            <li>Copper sample platforms that hold a sample board inside the fridge’s bottom-loading puck.</li>
+                            <li>Sample-puck holders and cases.</li>
+                            <li>Oxygen-free copper stock for a labmate’s cold fingers, and an aluminum fixture to hold their thin holder plate.</li>
+                            <li>A T-slot aluminum trolley that holds the fridge’s bottom loader. The layout is adapted from a commercial probe trolley. I made the model, the drawings and the bill of materials, and it was finished in November 2026.</li>
+                        </ul>
+                        <p><a href="#hardware">See the 3D models, drawings and photos below.</a></p>
+
+                        <h3 id="other">Other lab work</h3>
+                        <ul>
+                            <li>Surveyed the lab’s RF environment from 600 MHz to 6 GHz to identify the emission frequencies of the nearby airport radar.</li>
+                            <li>Set up the lab’s NAS server for automatic fridge-data uploads and remote measurements.</li>
+                            <li>Built the lab’s internal wiki on a Raspberry Pi server: procedures, recipes and meeting notes, with a chat assistant that answers from its pages. I also made an iPhone app for it, now in testing. <a href="projects/apps.html#lab-wiki">See the app.</a></li>
+                            <li>Gave group-meeting talks on quantum wells and on Schottky barriers at superconductor and germanium contacts.</li>
+                            <li>Made training videos for the lab: a lecture course, 3D walkthroughs of the bottom loader and the PPMS, and recordings of hands-on training. <a href="#videos-slides">See Videos and Slides.</a></li>
+                        </ul>
+
+                        <h3 id="coursework">Coursework</h3>
+                        <p>Quantum Mechanics, Electromagnetism, Intermediate and Advanced Mechanics, Methods of Theoretical Physics and Scientific Computing (Python). In Fall 2026: Condensed Matter Physics, Statistical Mechanics, and an independent study with Prof. Mazur.</p>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Coursework projects -->
-        <section class="featured-projects" style="background-color: #F9F9F9;">
+        <section class="page-hero sub-hero" id="hardware">
             <div class="container">
-                <h2 class="section-title"><span data-lang="en">Coursework Projects</span><span data-lang="kr">수업 프로젝트</span></h2>
-                <div class="projects-grid">
-                    <div class="project-card">
-                        <div class="project-image">
-                            <img src="images/jumping-ring-plot.png" alt="Jump height against ring temperature, with a linear fit" style="object-fit: contain; background: #fff;">
-                        </div>
-                        <div class="project-content">
-                            <h3 class="project-title">Jumping ring: height against temperature</h3>
-                            <p class="project-description">PHYS 20CL final project. I measured how high a ring jumps off a Thomson coil at ring temperatures from −196 °C to 148 °C. The colder the ring, the higher it jumped.</p>
-                            <a href="projects/jumping-ring.html" class="project-link">Learn More</a>
-                        </div>
-                    </div>
+                <h2 class="page-title"><span data-lang="en">Lab hardware</span><span data-lang="kr">실험 장비 설계</span></h2>
+                <p class="page-subtitle">Sample hardware for the Mazur Lab’s dilution refrigerators, most of it my own design.<br>Drag a model to turn it, scroll or pinch to zoom. The files are free to download.</p>
+            </div>
+        </section>
 
-                    <div class="project-card">
-                        <div class="project-image">
-                            <img src="finance_quant_analysis/images/pde_config_1.png" alt="Potential around two parallel plates, solved by relaxation">
+        <section class="professional-narrative">
+            <div class="container">
+                <div class="narrative-content">
+                    <div class="narrative-text">
+                        <h3 id="setting">Where it goes</h3>
+                        <p>The lab runs two Oxford Instruments Proteox dilution refrigerators. A sample is mounted on a circuit board inside a puck, and the puck goes up into the fridge from below on a bottom loader.</p>
+                        <figure class="site-figure wide">
+                            <img src="images/lab/fridges.jpg" alt="Two Proteox dilution refrigerator cabinets and their aluminum support frames in the lab" loading="lazy">
+                            <figcaption>The lab’s two Proteox dilution refrigerators.</figcaption>
+                        </figure>
+                        <div class="photo-row">
+                            <figure>
+                                <img src="images/lab/insert.jpg" alt="Fridge insert seen from below, with gold-plated stages and wiring" loading="lazy">
+                                <figcaption>The fridge insert from below.</figcaption>
+                            </figure>
+                            <figure>
+                                <img src="images/lab/puck.jpg" alt="Bottom-loader sample puck: a copper top plate on four legs above a grey base" loading="lazy">
+                                <figcaption>A sample puck. The board mounts between its legs.</figcaption>
+                            </figure>
+                            <figure>
+                                <img src="images/lab/puck-loaded.jpg" alt="Loaded puck seen from below, a sample board inside a copper ring" loading="lazy">
+                                <figcaption>A loaded puck from below.</figcaption>
+                            </figure>
                         </div>
-                        <div class="project-content">
-                            <h3 class="project-title">Laplace’s equation by relaxation</h3>
-                            <p class="project-description">PHYS 129L, scientific computing. I solved for the electric potential around two parallel plates on a grid by iterative relaxation.</p>
-                            <a href="projects/numerical-pde-solver.html" class="project-link">Learn More</a>
+                        <div class="photo-row tall">
+                            <figure>
+                                <img src="images/lab/insert-open.jpg" alt="A fridge insert hanging open inside its aluminum frame, with wiring running down its stages" loading="lazy">
+                                <figcaption>A fridge opened up, its insert hanging in the frame.</figcaption>
+                            </figure>
+                            <figure>
+                                <img src="images/lab/luca-insert.jpg" alt="A labmate in a cap looking up at the open fridge insert" loading="lazy">
+                                <figcaption>Luca, a labmate, at the insert.</figcaption>
+                            </figure>
+                            <figure>
+                                <img src="images/lab/luca-ladder.jpg" alt="A labmate on a stepladder beside the open fridge insert, inside the aluminum frame" loading="lazy">
+                                <figcaption>Luca on the ladder.</figcaption>
+                            </figure>
+                            <figure>
+                                <img src="images/lab/insert-stages.jpg" alt="Close-up of the gold-plated plates and copper parts of the insert’s lower stages" loading="lazy">
+                                <figcaption>The insert’s lower stages.</figcaption>
+                            </figure>
+                        </div>
+
+                        <h3 id="trolley">Bottom-loader trolley</h3>
+                        <p>The bottom loader is a 1,025 mm tube that carries the puck into the fridge. Between cooldowns it needs a stand that holds it upright and rolls it to the fridge. I designed this trolley for it in Autodesk Fusion, and it was finished in November 2026.</p>
+                        <figure class="site-figure">
+                            <img src="images/hardware/trolley-built.jpg" alt="The finished trolley: an aluminum T-slot frame on four casters with a handle, standing in the lab" loading="lazy">
+                            <figcaption>The finished trolley in the lab.</figcaption>
+                        </figure>
+                        <model-viewer class="model-view" src="models/trolley.glb" alt="3D model of the aluminum T-slot trolley holding the bottom loader" camera-controls touch-action="pan-y" loading="lazy" shadow-intensity="0.6" exposure="0.7" camera-orbit="35deg 75deg auto"></model-viewer>
+                        <ul>
+                            <li>A frame of 40 mm aluminum T-slot rail on four casters, laid out after a commercial probe trolley. The frame needs only saw cuts, with no drilling or tapping.</li>
+                            <li>The loader’s flange rests on two fork rails lined with low-friction UHMW strip. A swing gate closes the open end and locks with a spring plunger.</li>
+                            <li>Every part is a stock McMaster-Carr part, about $880 in all.</li>
+                            <li>When I measured the real loader at 1,025 mm, I raised the frame by 25 mm so the loader clears the floor by about 40 mm.</li>
+                        </ul>
+                        <figure class="site-figure wide">
+                            <img src="images/hardware/trolley-gate.jpg" alt="Close-up render of the swing gate, its pivot, shelf and spring-plunger latch, with numbered notes" loading="lazy">
+                            <figcaption>The swing gate and its latch, as I sent it to the lab for review.</figcaption>
+                        </figure>
+                        <figure class="site-figure">
+                            <img src="images/hardware/cart.jpg" alt="Render of an earlier design: a cart built from 1-inch T-slot rail" loading="lazy">
+                            <figcaption>My first design, a cart on 1-inch rail. A labmate suggested the trolley layout, so I modeled both and compared them. The trolley came out about $360 cheaper and harder to tip over.</figcaption>
+                        </figure>
+                        <div class="downloads">
+                            <a href="models/trolley.glb" download>3D model (GLB)</a>
+                            <a href="cad/trolley-parts-list.csv" download>Parts list (CSV)</a>
+                        </div>
+
+                        <h3 id="platforms">Copper sample platforms</h3>
+                        <p>The circuit board has to be held inside the puck’s cage so that the sample sits on the cage’s axis. A magnetic field in the plane of the sample and a field through it are two different experiments, so each board gets two platforms: an in-plane platform, which puts the applied field in the plane of the sample, and an out-of-plane platform, which puts it through the sample. The platforms are solid copper, which carries heat away from the board. Each part is generated from one parameter file and then cut against the puck’s own CAD model, so it cannot collide with the puck.</p>
+                        <p><strong>First pair.</strong> Machined in copper.</p>
+                        <model-viewer class="model-view short" src="models/platforms-polar-bear.glb" alt="3D model of the first pair of copper platforms, two small brackets" camera-controls touch-action="pan-y" loading="lazy" shadow-intensity="0.6" exposure="0.85" camera-orbit="30deg 60deg auto"></model-viewer>
+                        <div class="downloads">
+                            <a href="cad/polar-bear-platform-inplane.stl" download>In-plane platform (STL)</a>
+                            <a href="cad/polar-bear-platform-outofplane.stl" download>Out-of-plane platform (STL)</a>
+                        </div>
+                        <p><strong>Second pair, for a board from Delft.</strong> Designed in September 2026 and drawn for the machine shop. 3D-printable copies and a gauge of the cage let the fit be checked in plastic before any copper is cut.</p>
+                        <model-viewer class="model-view short" src="models/platforms-delft.glb" alt="3D model of the second pair of copper platforms: the out-of-plane platform, a deck with two paddles, and the in-plane platform, a C-shaped holder" camera-controls touch-action="pan-y" loading="lazy" shadow-intensity="0.6" exposure="0.85" camera-orbit="30deg 60deg auto"></model-viewer>
+                        <figure class="site-figure wide">
+                            <img src="images/hardware/delft-platform-D-drawing.png" alt="Machine-shop drawing of the in-plane platform, with front, side and plan views and notes" loading="lazy">
+                            <figcaption>My shop drawing for the in-plane platform.</figcaption>
+                        </figure>
+                        <div class="downloads">
+                            <a href="cad/delft-platform-C-outofplane.step" download>Out-of-plane platform (STEP)</a>
+                            <a href="cad/delft-platform-D-inplane.step" download>In-plane platform (STEP)</a>
+                            <a href="cad/delft-platform-D-drawing.pdf" target="_blank" rel="noopener noreferrer">Drawing (PDF)</a>
+                        </div>
+
+                        <h3 id="cold-fingers">Copper cold fingers</h3>
+                        <p>Milo Coombs, a labmate, designed a set of copper cold fingers and the holder plate that goes with them. I made the stock for the parts from high-purity oxygen-free copper, and the finished parts will be gold-plated so they thermalize well in the fridge. The holder plate is very thin, so I also machined an aluminum fixture to hold it. Copper is a difficult metal to machine, but I can do it well when I take my time.</p>
+                        <p>Next I will machine molybdenum, a refractory metal, for parts that go inside the lab’s MBE chamber. Anything in that chamber has to stay clean in ultra-high vacuum, so for those parts I will use IPA instead of cutting oil.</p>
+                        <figure class="site-figure wide">
+                            <img src="images/hardware/cf-parts.jpg" alt="An aluminum fixture plate with a small pocket and screws, above a copper cold finger and a grooved copper holder plate" loading="lazy">
+                            <figcaption>The aluminum fixture I machined, with the holder plate and a cold finger.</figcaption>
+                        </figure>
+                        <div class="photo-row">
+                            <figure>
+                                <img src="images/hardware/cf-stock.jpg" alt="A copper bar on a workbench, marked out in pen, next to a caliper" loading="lazy">
+                                <figcaption>The copper bar, marked out for the stock.</figcaption>
+                            </figure>
+                            <figure>
+                                <img src="images/hardware/cf-plate-front.jpg" alt="Copper holder plate with nested square grooves and a row of holes along each edge" loading="lazy">
+                                <figcaption>The holder plate, grooved side.</figcaption>
+                            </figure>
+                            <figure>
+                                <img src="images/hardware/cf-plate-back.jpg" alt="Flat back of the copper holder plate, with a raised step at each end" loading="lazy">
+                                <figcaption>The holder plate, flat side.</figcaption>
+                            </figure>
+                        </div>
+                        <div class="photo-row">
+                            <figure>
+                                <img src="images/hardware/cf-assembled.jpg" alt="The grooved holder plate stacked on a copper cold finger" loading="lazy">
+                                <figcaption>The holder plate on a cold finger.</figcaption>
+                            </figure>
+                            <figure>
+                                <img src="images/hardware/cf-side.jpg" style="object-position: 50% 100%;" alt="Side view of the copper stack standing on a bench" loading="lazy">
+                                <figcaption>From the side.</figcaption>
+                            </figure>
+                            <figure>
+                                <img src="images/hardware/cf-board.jpg" alt="A sample circuit board resting on the copper parts, beside the aluminum fixture" loading="lazy">
+                                <figcaption>With a sample board on top.</figcaption>
+                            </figure>
+                        </div>
+
+                        <h3 id="holders">Puck holders</h3>
+                        <p>3D-printed stands that hold a sample puck safely on the bench. A short script sets the outer shape and the two bores, one for the puck’s body and one for its nose, so a holder for a new puck is one command.</p>
+                        <model-viewer class="model-view short" src="models/puck-holders.glb" alt="3D model of five printed puck holders with different outer shapes" camera-controls touch-action="pan-y" loading="lazy" shadow-intensity="0.6" exposure="0.85" camera-orbit="0deg 50deg auto"></model-viewer>
+                        <div class="downloads">
+                            <a href="cad/puck-holders.zip" download>All 17 holders (STL, zip)</a>
                         </div>
                     </div>
                 </div>
-                <div class="text-center mt-4">
-                    <a href="projects.html" class="btn btn-primary"><span data-lang="en">All projects</span><span data-lang="kr">전체 프로젝트</span></a>
+            </div>
+        </section>
+
+        <section class="page-hero sub-hero" id="measurements">
+            <div class="container">
+                <h2 class="page-title"><span data-lang="en">Measurements</span><span data-lang="kr">측정</span></h2>
+                <p class="page-subtitle">Low-temperature transport measurements in the Mazur Lab.</p>
+            </div>
+        </section>
+
+        <section class="professional-narrative">
+            <div class="container">
+                <div class="narrative-content">
+                    <div class="narrative-text">
+                        <h3 id="fridge">Dilution refrigerator</h3>
+                        <p>I assist with lock-in magnetotransport measurements of Ge/SiGe Hall bars in the dilution refrigerator. The experiments follow IBM’s study of interface traps in Ge/SiGe (Massai et al., Communications Materials, 2024), and I am learning to extract carrier density and mobility from Hall and gate-sweep data. On the fridge I wire the lock-in amplifiers and Fischer cables, run cooldowns, and fill the cold traps every week.</p>
+
+                        <h3 id="ppms">PPMS</h3>
+                        <p>I run resistance measurements on a Quantum Design PPMS. In December 2026 I wire bonded four of a labmate’s thin-film samples and measured their resistance with lock-in amplifiers in two cooldowns from 300 K to 1.9 K.</p>
+                        <figure class="site-figure wide">
+                            <img src="images/measurements/ppms-rt.png" alt="Resistance divided by its 10 K value against temperature from 1.8 to 4 K for four iridium films on SiGe. The Ir/Al film annealed for 30 minutes drops to zero, the Ir-only film annealed for 30 minutes drops to about 0.43, and the two films annealed for 5 minutes barely drop." loading="lazy">
+                            <figcaption>Resistance of four iridium films on SiGe as they cool, each divided by its value at 10 K. Blue films have 1.5 nm of aluminum under 18 nm of iridium, orange films have iridium only. The Ir/Al film annealed for 30 minutes goes fully superconducting, the Ir-only film annealed for 30 minutes only partly, and the two films annealed for 5 minutes barely start to drop by 1.9 K. T<sub>c</sub> is where the resistance falls to half. Faint lines are the warm-ups.</figcaption>
+                        </figure>
+                        <p>I also made a step-by-step video on running a PPMS measurement with lock-in amplifiers. <a href="#ppms-video">Watch it under Videos and Slides.</a></p>
+                    </div>
+                    <div class="text-center">
+                        <a href="resume.html" class="btn btn-primary">CV</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="skills-section">
+            <div class="container">
+                <h2 class="section-title"><span data-lang="en">Skills</span><span data-lang="kr">기술</span></h2>
+                <div class="skills-grid">
+                    <div class="skill-category">
+                        <h3>Laboratory</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Dilution refrigerator logistics</span>
+                            <span class="skill-tag">Wire bonding</span>
+                            <span class="skill-tag">Lock-in amplifiers</span>
+                            <span class="skill-tag">RF spectrum analysis</span>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h3>Fabrication</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Photolithography</span>
+                            <span class="skill-tag">Wet etching (HF, HCl, BOE)</span>
+                            <span class="skill-tag">Field-emission SEM</span>
+                            <span class="skill-tag">Atomic layer deposition</span>
+                            <span class="skill-tag">E-beam evaporation</span>
+                            <span class="skill-tag">Maskless aligner</span>
+                            <span class="skill-tag">Rapid thermal processing</span>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h3>Design</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Autodesk Fusion</span>
+                            <span class="skill-tag">Manual mill and lathe</span>
+                            <span class="skill-tag">3D printing</span>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h3>Programming</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Python (NumPy, SciPy, Pandas, Matplotlib)</span>
+                            <span class="skill-tag">PyVISA</span>
+                            <span class="skill-tag">QCoDeS</span>
+                            <span class="skill-tag">MATLAB</span>
+                            <span class="skill-tag">Bash</span>
+                            <span class="skill-tag">LaTeX</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="page-hero sub-hero" id="teaching">
+            <div class="container">
+                <h2 class="page-title"><span data-lang="en">Teaching</span><span data-lang="kr">교육</span></h2>
+                <p class="page-subtitle"><span data-lang="en">Teaching, mentoring and outreach</span><span data-lang="kr">강의, 멘토링, 과학 대중화 활동</span></p>
+            </div>
+        </section>
+
+        <section class="professional-narrative">
+            <div class="container">
+                <div class="narrative-content">
+                    <div class="narrative-text">
+                        <h3 id="phys23">Undergraduate Learning Assistant, PHYS 23</h3>
+                        <p>Introduction to Electromagnetism with Prof. Ania Jayich, UC Santa Barbara, Spring 2026.</p>
+                        <ul>
+                            <li>Led three one-hour sections a week of 35 students each (105 students) and held office hours every week.</li>
+                            <li>Attended every lecture and organized the lecture notes in LaTeX.</li>
+                            <li>Wrote practice midterms and finals and led a three-hour review session before each exam.</li>
+                        </ul>
+
+                        <h3 id="phys180">A study of studying with AI (PHYS 180)</h3>
+                        <p>I took PHYS 180, Teaching Physics, the same quarter. For the course project I asked whether studying with AI pushes students toward the way novices organize physics knowledge, and whether they notice after the exam.</p>
+                        <p>I surveyed the PHYS 23 class three times, anonymously: 103 responses before the midterm, 63 after it and 102 before the final, out of about 105 students. I also ran a problem-sorting task adapted from Chi et al.</p>
+                        <ul>
+                            <li>88% used AI to study for the midterm.</li>
+                            <li>48% recognized the concept on a problem but could not start the setup, and 68% still felt ready.</li>
+                            <li>Frequent self-testing fell from 48% to 26% after the midterm.</li>
+                            <li>The sorting task was inconclusive, because it was confounded.</li>
+                        </ul>
+                        <p>I presented the study at the end of the quarter. The responses were collected with <a href="projects/survey-gate.html">survey-gate</a>, a small page I wrote that asks the survey questions before it releases the practice exam.</p>
+
+                        <h3 id="mentoring">Mentoring and outreach</h3>
+                        <ul>
+                            <li>Society of Physics Students mentor: one student each year, in 2025-26 and 2026-27.</li>
+                            <li>Physics Circus: I visit elementary school science nights and run demonstrations such as the Meissner effect and the jumping ring.</li>
+                        </ul>
+
+                        <h3 id="videos">Instructional videos</h3>
+                        <p>I make training videos for the Mazur Lab: a lecture series on the physics behind the lab’s experiments, 3D walkthroughs of lab procedures and recordings of hands-on training. <a href="#videos-slides">See Videos and Slides below.</a></p>
+
+                        <h3 id="instructor">Academic Instructor, Seoul Language Institute</h3>
+                        <p>Busan, South Korea, 2021 to 2022 and March to September 2024. I taught physics, linear algebra and calculus to high school students and was promoted to Head of Teaching Assistants.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="page-hero sub-hero" id="videos-slides">
+            <div class="container">
+                <h2 class="page-title"><span data-lang="en">Videos and slides</span><span data-lang="kr">영상과 슬라이드</span></h2>
+                <p class="page-subtitle">Training videos I make for the Mazur Lab, and slides from my talks.<br>All the videos are on <a href="https://www.youtube.com/@songgunlee9227" target="_blank" rel="noopener noreferrer">my YouTube channel</a>.</p>
+            </div>
+        </section>
+
+        <section class="professional-narrative">
+            <div class="container">
+                <div class="narrative-content">
+                    <div class="narrative-text">
+                        <h3 id="slides">Slides</h3>
+                        <p><strong>Hard superconducting gap in germanium.</strong> My slides on Tosato et al., Communications Materials 4, 23 (2023): how annealing platinum into germanium gives it a hard superconducting gap, followed by a second study that uses granular aluminum.</p>
+                        <div class="pdf-viewer-shell">
+                            <div class="pdf-toolbar">
+                                <div class="pdf-actions">
+                                    <a href="slides/hard-gap-germanium.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-secondary"><span data-lang="en">Open PDF</span><span data-lang="kr">PDF 열기</span></a>
+                                    <a href="slides/hard-gap-germanium.pdf" download class="btn btn-primary"><span data-lang="en">Download PDF</span><span data-lang="kr">PDF 다운로드</span></a>
+                                </div>
+                            </div>
+                            <div class="pdf-container slides">
+                                <div class="pdf-viewer-root" data-pdf-src="slides/hard-gap-germanium.pdf"></div>
+                            </div>
+                        </div>
+
+                        <div class="slide-card">
+                            <a href="slides/low-mobility.pdf" target="_blank" rel="noopener noreferrer"><img src="images/slides/low-mobility.jpg" alt="Title slide: What Does Low Mobility Actually Mean?" loading="lazy"></a>
+                            <div>
+                                <p><strong>What does low mobility actually mean?</strong> Group-meeting talk. Is a reported hole mobility of 1 or 10 cm²/(V s) even well defined? At that mobility the mean free path comes out shorter than the lattice constant, and the band picture behind the number breaks down.</p>
+                                <div class="downloads"><a href="slides/low-mobility.pdf" target="_blank" rel="noopener noreferrer">Open PDF</a><a href="slides/low-mobility.pdf" download>Download</a></div>
+                            </div>
+                        </div>
+                        <div class="slide-card">
+                            <a href="slides/schottky-barrier.pdf" target="_blank" rel="noopener noreferrer"><img src="images/slides/schottky-barrier.jpg" alt="Title slide: Metal-Semiconductor Junctions and the Schottky Barrier" loading="lazy"></a>
+                            <div>
+                                <p><strong>Metal-semiconductor junctions and the Schottky barrier.</strong> Group-meeting talk. Why a metal on germanium forms a pinned Schottky barrier, and how heavy doping and an anneal that forms a germanide turn it into an ohmic contact.</p>
+                                <div class="downloads"><a href="slides/schottky-barrier.pdf" target="_blank" rel="noopener noreferrer">Open PDF</a><a href="slides/schottky-barrier.pdf" download>Download</a></div>
+                            </div>
+                        </div>
+                        <div class="slide-card">
+                            <a href="slides/quantum-wells.pdf" target="_blank" rel="noopener noreferrer"><img src="images/slides/quantum-wells.jpg" alt="Slide from Quantum Wells: electrons confined in 3D, 2D, 1D and 0D" loading="lazy"></a>
+                            <div>
+                                <p><strong>Quantum wells.</strong> Group-meeting talk. From band structure to the 2D electron gas: band offsets in Ge/SiGe, square wells, density of states and gate-defined quantum dots.</p>
+                                <div class="downloads"><a href="slides/quantum-wells.pdf" target="_blank" rel="noopener noreferrer">Open PDF</a><a href="slides/quantum-wells.pdf" download>Download</a></div>
+                            </div>
+                        </div>
+
+                        <h3 id="course">Mazur Lab Course</h3>
+                        <p>A lecture series on the solid-state physics behind the lab’s experiments. The first seven lectures cover energy bands, the Fermi level, effective mass, density of states and doping.</p>
+                        <figure class="video">
+                            <iframe src="https://www.youtube-nocookie.com/embed/83keMhDT8OU" title="Mazur Lab Course 01: What are we trying to build?" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                            <figcaption>Lecture 01: What are we trying to build?</figcaption>
+                        </figure>
+
+                        <h3 id="walkthroughs">3D walkthroughs</h3>
+                        <p>Narrated 3D walkthroughs of two lab procedures, step by step.</p>
+                        <figure class="video">
+                            <iframe src="https://www.youtube-nocookie.com/embed/DTmYvyIkrno" title="Proteox Bottom Loader in 3D: Loading and Unloading a Sample Puck" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                            <figcaption>Loading and unloading a sample puck with the Proteox bottom loader.</figcaption>
+                        </figure>
+
+                        <figure class="video" id="ppms-video">
+                            <iframe src="https://www.youtube-nocookie.com/embed/nq60YeCfs_g" title="How to Load and Run a PPMS Measurement with Lock-In Amplifiers" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                            <figcaption>Loading a sample into a PPMS and measuring its resistance with lock-in amplifiers.</figcaption>
+                        </figure>
+
+                        <h3 id="training">Hands-on training</h3>
+                        <p>Recordings of hands-on training: closing a Proteox fridge, and the physics machine shop training in six parts.</p>
+                        <figure class="video">
+                            <iframe src="https://www.youtube-nocookie.com/embed/nC4SGXlNqpk" title="Proteox S Fridge Closing" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                            <figcaption>Closing a Proteox fridge.</figcaption>
+                        </figure>
+                        <h4>Physics machine shop training</h4>
+                        <div class="video-grid">
+                            <figure class="video">
+                                <iframe src="https://www.youtube-nocookie.com/embed/5WCWgAQ4d24" title="Physics Machine Shop Step 1" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                                <figcaption>Step 1</figcaption>
+                            </figure>
+                            <figure class="video">
+                                <iframe src="https://www.youtube-nocookie.com/embed/ihHwoRcmgGo" title="Physics Machine Shop Step 2" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                                <figcaption>Step 2</figcaption>
+                            </figure>
+                            <figure class="video">
+                                <iframe src="https://www.youtube-nocookie.com/embed/smavaJMvsbs" title="Physics Machine Shop Step 3" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                                <figcaption>Step 3</figcaption>
+                            </figure>
+                            <figure class="video">
+                                <iframe src="https://www.youtube-nocookie.com/embed/4JmwNIFeaAI" title="Physics Machine Shop Step 4" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                                <figcaption>Step 4</figcaption>
+                            </figure>
+                            <figure class="video">
+                                <iframe src="https://www.youtube-nocookie.com/embed/icwFxaiXo1M" title="Physics Machine Shop Step 5" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                                <figcaption>Step 5</figcaption>
+                            </figure>
+                            <figure class="video">
+                                <iframe src="https://www.youtube-nocookie.com/embed/jIkBQT_bDQg" title="Physics Machine Shop Step 6" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                                <figcaption>Step 6: coordinates</figcaption>
+                            </figure>
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>
@@ -176,6 +524,7 @@
         </footer>
     </main>
 
+    <script src="pdf-viewer.js"></script>
     <script src="script.js"></script>
     <script>
     (function() {

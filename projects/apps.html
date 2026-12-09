@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Three Apps on the App Store - Songgun Lee</title>
+    <title>iPhone and Mac Apps - Songgun Lee</title>
     <link rel="stylesheet" href="../styles.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -24,8 +24,11 @@
         <nav class="sidebar-nav">
             <ul class="nav-menu">
                 <li class="nav-item"><a href="../index.html" class="nav-link"><span class="nav-en">Home</span><span class="nav-kr">홈</span></a></li>
-                <li class="nav-item"><a href="../research.html" class="nav-link"><span class="nav-en">Research</span><span class="nav-kr">연구</span></a></li>
-                <li class="nav-item"><a href="../teaching.html" class="nav-link"><span class="nav-en">Teaching</span><span class="nav-kr">교육</span></a></li>
+                <li class="nav-item"><a href="../index.html#research" class="nav-link"><span class="nav-en">Research</span><span class="nav-kr">연구</span></a></li>
+                <li class="nav-item nav-sub"><a href="../index.html#hardware" class="nav-link"><span class="nav-en">Hardware</span><span class="nav-kr">장비</span></a></li>
+                <li class="nav-item nav-sub"><a href="../index.html#measurements" class="nav-link"><span class="nav-en">Measurements</span><span class="nav-kr">측정</span></a></li>
+                <li class="nav-item"><a href="../index.html#teaching" class="nav-link"><span class="nav-en">Teaching</span><span class="nav-kr">교육</span></a></li>
+                <li class="nav-item nav-sub"><a href="../index.html#videos-slides" class="nav-link"><span class="nav-en">Videos and Slides</span><span class="nav-kr">영상과 슬라이드</span></a></li>
                 <li class="nav-item"><a href="../projects.html" class="nav-link active"><span class="nav-en">Projects</span><span class="nav-kr">프로젝트</span></a></li>
                 <li class="nav-item"><a href="../resume.html" class="nav-link"><span class="nav-en">CV</span><span class="nav-kr">CV</span></a></li>
                 <li class="nav-item"><a href="../about.html" class="nav-link"><span class="nav-en">About</span><span class="nav-kr">소개</span></a></li>
@@ -72,10 +75,10 @@
     <main class="main-content project-detail">
         <section class="project-detail-hero">
             <div class="container">
-                <h1 class="page-title">Three Apps on the App Store</h1>
+                <h1 class="page-title">iPhone and Mac Apps</h1>
                 <p class="page-subtitle">
-                    <span data-lang="en">Tomatime, Doomblock and Decant, written in Swift and SwiftUI.</span>
-                    <span data-lang="kr">Swift와 SwiftUI로 만든 Tomatime, Doomblock, Decant.</span>
+                    <span data-lang="en">Tomatime, Doomblock and Decant on the App Store, and a wiki app for my lab, written in Swift and SwiftUI.</span>
+                    <span data-lang="kr">Swift와 SwiftUI로 만든 Tomatime, Doomblock, Decant, 그리고 연구실 위키 앱.</span>
                 </p>
                 <div class="detail-meta">
                     <span class="tech-tag">Swift</span>
@@ -91,7 +94,7 @@
             <div class="container">
                 <div class="content-block">
                     <h2><span data-lang="en">Overview</span><span data-lang="kr">개요</span></h2>
-                    <p>I published three apps on the App Store in 2026, all written in Swift and SwiftUI and all free: a focus timer, and two apps that make short-form video feeds harder to fall into. Doomblock and Decant have English and Korean interfaces.</p>
+                    <p>I published three apps on the App Store in 2026, all written in Swift and SwiftUI and all free: a focus timer, and two apps that make short-form video feeds harder to fall into. Doomblock and Decant have English and Korean interfaces. I also made an iPhone app for my lab’s wiki, which is in testing.</p>
                 </div>
                 <div class="content-block" id="tomatime">
                     <h2><span data-lang="en">Tomatime</span><span data-lang="kr">Tomatime</span></h2>
@@ -125,6 +128,18 @@
                         <figure><img src="../images/apps/decant-filters.jpg" alt="Decant filter settings for Instagram and Snapchat, in Korean" loading="lazy"><figcaption>Filter settings, in the Korean interface</figcaption></figure>
                     </div>
                     <p><a href="https://apps.apple.com/us/app/decant-social-filter/id6792462133" target="_blank" rel="noopener noreferrer">Decant on the App Store</a></p>
+                </div>
+                <div class="content-block" id="lab-wiki">
+                    <h2><span data-lang="en">Mazur Lab Wiki</span><span data-lang="kr">Mazur Lab Wiki</span></h2>
+                    <p><strong>The Mazur Lab’s wiki on your phone.</strong> iPhone, in testing since November 2026.</p>
+                    <p>I set up the lab’s wiki, a MediaWiki site on a Raspberry Pi server that lab members reach over the lab’s private network. It holds the lab’s procedures, recipes, meeting notes and each person’s to-do list. The app keeps a copy of every page on the phone, so the wiki stays readable without a connection and search runs on the phone. Ticking a to-do box saves the change to the wiki, and an Ask button answers questions in plain words and highlights the passage it used.</p>
+                    <p>Pages keep the wiki’s own look, and the app around them is SwiftUI. Every push to the main branch runs the tests and uploads a build to App Store Connect through GitHub Actions. The wiki itself is private, so these screenshots are from the app’s demo mode, with made-up content.</p>
+                    <div class="shot-row">
+                        <figure><img src="../images/apps/labwiki-main.jpg" alt="Mazur Lab Wiki demo: the main page with links to equipment, cleanroom, meetings and people" loading="lazy"><figcaption>Main page</figcaption></figure>
+                        <figure><img src="../images/apps/labwiki-page.jpg" alt="Mazur Lab Wiki demo: a page about the dilution fridge with a diagram of its plates" loading="lazy"><figcaption>A wiki page</figcaption></figure>
+                        <figure><img src="../images/apps/labwiki-ask.jpg" alt="Mazur Lab Wiki demo: asking how cold the fridge gets, with the answer and its source page" loading="lazy"><figcaption>Ask the wiki</figcaption></figure>
+                        <figure><img src="../images/apps/labwiki-search.jpg" alt="Mazur Lab Wiki demo: search results for the word bond" loading="lazy"><figcaption>Search</figcaption></figure>
+                    </div>
                 </div>
 
                 <div class="project-nav-footer">

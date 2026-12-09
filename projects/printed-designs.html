@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal 3D-Printed Designs - Songgun Lee</title>
+    <link rel="stylesheet" href="../styles.css">
+    <script type="module" src="https://cdn.jsdelivr.net/npm/@google/model-viewer@3.5.0/dist/model-viewer.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <aside class="sidebar">
+        <div class="sidebar-header">
+            <div class="profile-image-container">
+                <img src="../SonggunLee_.jpg" alt="Songgun Lee" class="profile-image">
+            </div>
+            <h1 class="brand-name"><a href="../index.html">Songgun Lee</a></h1>
+            <p class="brand-tagline">Undergraduate Researcher<br>Mazur Lab, UC Santa Barbara</p>
+        </div>
+
+        <nav class="sidebar-nav">
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="../index.html" class="nav-link"><span class="nav-en">Home</span><span class="nav-kr">홈</span></a></li>
+                <li class="nav-item"><a href="../index.html#research" class="nav-link"><span class="nav-en">Research</span><span class="nav-kr">연구</span></a></li>
+                <li class="nav-item nav-sub"><a href="../index.html#hardware" class="nav-link"><span class="nav-en">Hardware</span><span class="nav-kr">장비</span></a></li>
+                <li class="nav-item nav-sub"><a href="../index.html#measurements" class="nav-link"><span class="nav-en">Measurements</span><span class="nav-kr">측정</span></a></li>
+                <li class="nav-item"><a href="../index.html#teaching" class="nav-link"><span class="nav-en">Teaching</span><span class="nav-kr">교육</span></a></li>
+                <li class="nav-item nav-sub"><a href="../index.html#videos-slides" class="nav-link"><span class="nav-en">Videos and Slides</span><span class="nav-kr">영상과 슬라이드</span></a></li>
+                <li class="nav-item"><a href="../projects.html" class="nav-link active"><span class="nav-en">Projects</span><span class="nav-kr">프로젝트</span></a></li>
+                <li class="nav-item"><a href="../resume.html" class="nav-link"><span class="nav-en">CV</span><span class="nav-kr">CV</span></a></li>
+                <li class="nav-item"><a href="../about.html" class="nav-link"><span class="nav-en">About</span><span class="nav-kr">소개</span></a></li>
+                <li class="nav-item"><a href="../contact.html" class="nav-link"><span class="nav-en">Contact</span><span class="nav-kr">연락처</span></a></li>
+            </ul>
+        <!-- Language Toggle -->
+        <div class="lang-switcher">
+            <button class="lang-btn active" data-lang="en" onclick="setLang('en')">EN</button>
+            <button class="lang-btn" data-lang="kr" onclick="setLang('kr')">한국어</button>
+        </div>
+        </nav>
+
+        <div class="sidebar-footer">
+            <div class="social-links">
+                <a href="https://www.linkedin.com/in/songgun-lee-562991227/" target="_blank" rel="noopener noreferrer"
+                    aria-label="LinkedIn">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                        <rect x="2" y="9" width="4" height="12"></rect>
+                        <circle cx="4" cy="4" r="2"></circle>
+                    </svg>
+                </a>
+                <a href="https://github.com/sgjlee0520" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path
+                            d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 1.19 6.44 1.54A3.37 3.37 0 0 0 9 15.82V19">
+                        </path>
+                    </svg>
+                </a>
+</div>
+            <p class="copyright">&copy; 2026 Songgun Lee.</p>
+        </div>
+    </aside>
+
+    <!-- Mobile Toggle -->
+    <div class="hamburger">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+    </div>
+
+    <main class="main-content project-detail">
+        <section class="project-detail-hero">
+            <div class="container">
+                <h1 class="page-title">Personal 3D-Printed Designs</h1>
+                <p class="page-subtitle">
+                    <span data-lang="en">Everyday things I designed for my home and printed in PLA.</span>
+                    <span data-lang="kr">집에서 쓰려고 직접 설계하고 PLA로 출력한 생활용품.</span>
+                </p>
+                <div class="detail-meta">
+                    <span class="tech-tag">CAD</span>
+                    <span class="tech-tag">3D printing</span>
+                    <span class="tech-tag">PLA</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="detail-content">
+            <div class="container">
+                <div class="content-block">
+                    <h2><span data-lang="en">Overview</span><span data-lang="kr">개요</span></h2>
+                    <p>Outside the lab I design small parts for my own use and print them. Each model is a closed, print-ready solid. Drag a model to turn it, scroll or pinch to zoom, and download the STL to print your own.</p>
+                </div>
+                <div class="content-block" id="phone-stand">
+                    <h2>Phone stand</h2>
+                    <p>A desk stand that holds a phone upright, 75 mm wide. The version shown is my second, a thicker revision of the first, which takes about 6 hours to print in PLA.</p>
+                    <model-viewer class="model-view short" src="../models/personal/phone-stand.glb" alt="3D model of the phone stand: a slanted back with a cutout, a lip in front and two feet behind" camera-controls touch-action="pan-y" loading="lazy" shadow-intensity="0.6" exposure="0.9" camera-orbit="30deg 65deg auto"></model-viewer>
+                    <div class="downloads"><a href="../cad/personal/phone-stand.stl" download>STL</a></div>
+                </div>
+                <div class="content-block" id="toothbrush-holder">
+                    <h2>Toothbrush and razor holder</h2>
+                    <p>Two tubes for toothbrushes and a square cup for a razor, on a tray with a raised rim. It is 112 mm long and about a 4.5-hour print in PLA.</p>
+                    <model-viewer class="model-view short" src="../models/personal/toothbrush-holder.glb" alt="3D model of the holder: two round tubes and a square cup standing on a rimmed tray" camera-controls touch-action="pan-y" loading="lazy" shadow-intensity="0.6" exposure="0.9" camera-orbit="30deg 65deg auto"></model-viewer>
+                    <div class="downloads"><a href="../cad/personal/toothbrush-holder.stl" download>STL</a></div>
+                </div>
+                <div class="content-block" id="rinse-cup">
+                    <h2>Rinse cup</h2>
+                    <p>A cup for rinsing after brushing, 73 mm across and 65 mm tall.</p>
+                    <model-viewer class="model-view short" src="../models/personal/rinse-cup.glb" alt="3D model of a plain round cup, slightly tapered" camera-controls touch-action="pan-y" loading="lazy" shadow-intensity="0.6" exposure="0.9" camera-orbit="30deg 65deg auto"></model-viewer>
+                    <div class="downloads"><a href="../cad/personal/rinse-cup.stl" download>STL</a></div>
+                </div>
+                <div class="content-block" id="soap-dish">
+                    <h2>Soap dish</h2>
+                    <p>Written as a Python script that builds the part through the Autodesk Fusion API, so every size is a parameter. The soap sits on five rails above twenty drain slots in the floor. Inside it is 91 by 100 mm and 20 mm deep, with 2 mm walls.</p>
+                    <model-viewer class="model-view short" src="../models/personal/soap-dish.glb" alt="3D model of a shallow square soap dish with rails and slots in its floor" camera-controls touch-action="pan-y" loading="lazy" shadow-intensity="0.6" exposure="0.9" camera-orbit="30deg 65deg auto"></model-viewer>
+                    <div class="downloads"><a href="../cad/personal/soap-dish.stl" download>STL</a></div>
+                </div>
+                <div class="content-block" id="desk-organizer">
+                    <h2>Desk organizer</h2>
+                    <p>A 19 cm cube with compartments of different sizes on top and a slanted bay in front, with a label engraved inside the bay.</p>
+                    <model-viewer class="model-view short" src="../models/personal/desk-organizer.glb" alt="3D model of a cube-shaped organizer with compartments on top and a slanted opening in front" camera-controls touch-action="pan-y" loading="lazy" shadow-intensity="0.6" exposure="0.9" camera-orbit="30deg 65deg auto"></model-viewer>
+                    <div class="downloads"><a href="../cad/personal/desk-organizer.stl" download>STL</a></div>
+                </div>
+
+                <div class="project-nav-footer">
+                    <a href="../projects.html" class="btn btn-primary"><span data-lang="en">Back to Projects</span><span data-lang="kr">프로젝트로</span></a>
+                </div>
+            </div>
+        </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2026 Songgun Lee. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="https://www.linkedin.com/in/songgun-lee-562991227/" target="_blank"
+                        rel="noopener noreferrer">LinkedIn</a>
+                    <a href="https://github.com/sgjlee0520" target="_blank" rel="noopener noreferrer">GitHub</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    </main>
+    <script>
+    (function() {
+        var saved = localStorage.getItem('siteLang') || 'en';
+        if (saved === 'kr') document.body.classList.add('lang-kr');
+        document.querySelectorAll('.lang-btn').forEach(function(btn) {
+            btn.classList.toggle('active', btn.dataset.lang === saved);
+        });
+    })();
+    function setLang(lang) {
+        localStorage.setItem('siteLang', lang);
+        document.body.classList.toggle('lang-kr', lang === 'kr');
+        document.querySelectorAll('.lang-btn').forEach(function(btn) {
+            btn.classList.toggle('active', btn.dataset.lang === lang);
+        });
+    }
+    </script>
+    <script src="../script.js"></script>
+</body>
+
+</html>

@@ -34,8 +34,11 @@
         <nav class="sidebar-nav">
             <ul class="nav-menu">
                 <li class="nav-item"><a href="index.html" class="nav-link"><span class="nav-en">Home</span><span class="nav-kr">홈</span></a></li>
-                <li class="nav-item"><a href="research.html" class="nav-link"><span class="nav-en">Research</span><span class="nav-kr">연구</span></a></li>
-                <li class="nav-item"><a href="teaching.html" class="nav-link"><span class="nav-en">Teaching</span><span class="nav-kr">교육</span></a></li>
+                <li class="nav-item"><a href="index.html#research" class="nav-link"><span class="nav-en">Research</span><span class="nav-kr">연구</span></a></li>
+                <li class="nav-item nav-sub"><a href="index.html#hardware" class="nav-link"><span class="nav-en">Hardware</span><span class="nav-kr">장비</span></a></li>
+                <li class="nav-item nav-sub"><a href="index.html#measurements" class="nav-link"><span class="nav-en">Measurements</span><span class="nav-kr">측정</span></a></li>
+                <li class="nav-item"><a href="index.html#teaching" class="nav-link"><span class="nav-en">Teaching</span><span class="nav-kr">교육</span></a></li>
+                <li class="nav-item nav-sub"><a href="index.html#videos-slides" class="nav-link"><span class="nav-en">Videos and Slides</span><span class="nav-kr">영상과 슬라이드</span></a></li>
                 <li class="nav-item"><a href="projects.html" class="nav-link active"><span class="nav-en">Projects</span><span class="nav-kr">프로젝트</span></a></li>
                 <li class="nav-item"><a href="resume.html" class="nav-link"><span class="nav-en">CV</span><span class="nav-kr">CV</span></a></li>
                 <li class="nav-item"><a href="about.html" class="nav-link"><span class="nav-en">About</span><span class="nav-kr">소개</span></a></li>
@@ -85,8 +88,8 @@
             <div class="container">
                 <h1 class="page-title"><span data-lang="en">Projects</span><span data-lang="kr">프로젝트</span></h1>
                 <p class="page-subtitle">
-                    <span data-lang="en">Lab courses, scientific computing coursework and software. My research is on the <a href="research.html">Research</a> page.</span>
-                    <span data-lang="kr">실험 수업, 계산 물리 수업, 소프트웨어 작업입니다. 연구 내용은 <a href="research.html">연구</a> 페이지에 있습니다.</span>
+                    <span data-lang="en">Lab courses, scientific computing coursework, software and 3D-printed designs. My research is under <a href="index.html#research">Research</a>.</span>
+                    <span data-lang="kr">실험 수업, 계산 물리 수업, 소프트웨어, 3D 프린팅 설계입니다. 연구 내용은 <a href="index.html#research">연구</a>에 있습니다.</span>
                 </p>
             </div>
         </section>
@@ -98,6 +101,7 @@
                     <button class="filter-btn" onclick="filterProjects('experimental')"><span data-lang="en">Lab courses</span><span data-lang="kr">실험 수업</span></button>
                     <button class="filter-btn" onclick="filterProjects('computational-coursework')"><span data-lang="en">Scientific computing</span><span data-lang="kr">계산 물리</span></button>
                     <button class="filter-btn" onclick="filterProjects('other')"><span data-lang="en">Software</span><span data-lang="kr">소프트웨어</span></button>
+                    <button class="filter-btn" onclick="filterProjects('design')"><span data-lang="en">3D printing</span><span data-lang="kr">3D 프린팅</span></button>
                 </div>
             </div>
         </section>
@@ -250,8 +254,8 @@
                             </div>
                         </div>
                         <div class="project-content">
-                            <h3 class="project-title">Three Apps on the App Store</h3>
-                            <p class="project-description">Tomatime is a focus timer for Mac, iPhone and Apple Watch. Doomblock blocks doomscrolling. Decant is a social filter.</p>
+                            <h3 class="project-title">iPhone and Mac Apps</h3>
+                            <p class="project-description">Tomatime is a focus timer for Mac, iPhone and Apple Watch. Doomblock blocks doomscrolling. Decant is a social filter. Mazur Lab Wiki puts my lab’s wiki on the phone.</p>
                             <div class="project-tech">
                                 <span class="tech-tag">Swift</span>
                                 <span class="tech-tag">SwiftUI</span>
@@ -269,7 +273,7 @@
                         </div>
                         <div class="project-content">
                             <h3 class="project-title">survey-gate</h3>
-                            <p class="project-description">A survey-gated download page for PHYS 23 practice exams. I used it to collect the student responses for my <a href="teaching.html#phys180">PHYS 180 study</a>.</p>
+                            <p class="project-description">A survey-gated download page for PHYS 23 practice exams. I used it to collect the student responses for my <a href="index.html#phys180">PHYS 180 study</a>.</p>
                             <div class="project-tech">
                                 <span class="tech-tag">HTML</span>
                                 <span class="tech-tag">JavaScript</span>
@@ -290,6 +294,21 @@
                                 <span class="tech-tag">Raspberry Pi</span>
                             </div>
                             <a href="projects/warehouse-inventory.html" class="project-link">View Project</a>
+                        </div>
+                    </div>
+
+                    <div class="project-item" data-category="design">
+                        <div class="project-image">
+                            <img src="images/printed/cover.jpg" alt="Renders of three of my designs: a phone stand, a toothbrush holder and a desk organizer" style="object-fit: contain; background: #fff;">
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Personal 3D-Printed Designs</h3>
+                            <p class="project-description">A phone stand, a toothbrush and razor holder, a rinse cup, a soap dish built by a script through the Fusion API, and a desk organizer. Each one turns in 3D in the browser.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">CAD</span>
+                                <span class="tech-tag">3D printing</span>
+                            </div>
+                            <a href="projects/printed-designs.html" class="project-link">View Project</a>
                         </div>
                     </div>
                 </div>
